@@ -47,6 +47,8 @@
   .balon { background:#fffaf2; color:#2a1f16; font-weight:700; font-size:12px; padding:5px 10px; border-radius:10px; white-space:nowrap; box-shadow:0 2px 10px rgba(0,0,0,.35); position:relative; }
   .balon::after { content:""; position:absolute; left:50%; bottom:-6px; margin-left:-6px; border:6px solid transparent; border-top-color:#fffaf2; border-bottom:0; }
   #yukleniyor { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; color:var(--muted); font-size:14px; pointer-events:none; }
+  @media (max-width:760px) { header { flex-wrap:wrap; gap:6px; padding:7px 10px; } header h1 { font-size:14px; width:100%; } .sp { display:none; } .chip, button { font-size:11px; padding:3px 8px; }
+    main { flex-direction:column; } #sahne { flex:none; height:58vh; } aside { width:100%; flex:1; border-left:0; border-top:1px solid var(--line); } }
 </style>
 <script type="importmap">
 { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
@@ -812,7 +814,7 @@ setInterval(() => { yukle(); etiketGuncelle(); panelCiz(); }, 60000);
 setTimeout(() => { if (KISI.sahip) ezgiGeldi(); }, 3000);
 requestAnimationFrame(dongu);
 window.__ofis = { renderer, camera, controls, KISI, KOPEK };
-window.gorunumSifirla = () => { const k = Math.max(0.8, Math.min(1.5, 1.5 / camera.aspect)); camera.position.set(0.2, 37*k, 25*k); controls.target.set(0.2, 0, 0); };
+window.gorunumSifirla = () => { const k = Math.max(0.8, Math.min(1.9, 1.5 / camera.aspect)); camera.position.set(0.2, 37*k, 25*k); controls.target.set(0.2, 0, 0); };
 gorunumSifirla();
 </script>
 </body>

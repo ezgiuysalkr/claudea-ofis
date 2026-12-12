@@ -1,5 +1,5 @@
 {
- "guncelleme": 1797048511,
+ "guncelleme": 1797048736,
  "personel": {
   "sahip": {
    "unvan": "Ajans Sahibi",
@@ -7,7 +7,7 @@
    "departman": "patron",
    "durum": "calisiyor",
    "is": "Ekiple çalışıyor",
-   "zaman": 1797048511
+   "zaman": 1797048639
   },
   "mudur": {
    "unvan": "Ajans Müdürü",
@@ -15,7 +15,7 @@
    "departman": "yonetim",
    "durum": "calisiyor",
    "is": "İşleri dağıtıyor",
-   "zaman": 1797048511
+   "zaman": 1797048639
   },
   "musteri-temsilcisi": {
    "unvan": "Müşteri Temsilcisi",
@@ -127,7 +127,7 @@
    "departman": "teknik",
    "durum": "bos",
    "is": "",
-   "zaman": 0
+   "zaman": 1797048736
   },
   "beceri-kurucu": {
    "unvan": "Beceri Sorumlusu",
@@ -172,76 +172,76 @@
  },
  "olaylar": [
   {
-   "kim": "sahip",
-   "durum": "bos",
-   "zaman": 1797048233,
-   "is": ""
-  },
-  {
-   "kim": "mudur",
-   "durum": "rapor",
-   "zaman": 1797048233,
-   "is": ""
-  },
-  {
-   "kim": "sahip",
-   "durum": "calisiyor",
-   "zaman": 1797048380,
-   "is": "Ekiple çalışıyor"
-  },
-  {
-   "kim": "mudur",
-   "durum": "calisiyor",
-   "zaman": 1797048380,
-   "is": "İşleri dağıtıyor"
-  },
-  {
-   "kim": "sahip",
-   "durum": "bos",
-   "zaman": 1797048442,
-   "is": ""
-  },
-  {
-   "kim": "mudur",
-   "durum": "rapor",
-   "zaman": 1797048442,
-   "is": ""
-  },
-  {
-   "kim": "sahip",
-   "durum": "calisiyor",
-   "zaman": 1797048478,
-   "is": "Ekiple çalışıyor"
-  },
-  {
-   "kim": "mudur",
-   "durum": "calisiyor",
-   "zaman": 1797048478,
-   "is": "İşleri dağıtıyor"
-  },
-  {
-   "kim": "sahip",
-   "durum": "bos",
-   "zaman": 1797048500,
-   "is": ""
-  },
-  {
-   "kim": "mudur",
-   "durum": "rapor",
-   "zaman": 1797048500,
-   "is": ""
-  },
-  {
-   "kim": "sahip",
-   "durum": "calisiyor",
-   "zaman": 1797048511,
-   "is": "Ekiple çalışıyor"
-  },
-  {
    "kim": "mudur",
    "durum": "calisiyor",
    "zaman": 1797048511,
    "is": "İşleri dağıtıyor"
+  },
+  {
+   "kim": "sahip",
+   "durum": "bos",
+   "zaman": 1797048536,
+   "is": ""
+  },
+  {
+   "kim": "mudur",
+   "durum": "rapor",
+   "zaman": 1797048536,
+   "is": ""
+  },
+  {
+   "kim": "sahip",
+   "durum": "calisiyor",
+   "zaman": 1797048551,
+   "is": "Ekiple çalışıyor"
+  },
+  {
+   "kim": "mudur",
+   "durum": "calisiyor",
+   "zaman": 1797048551,
+   "is": "İşleri dağıtıyor"
+  },
+  {
+   "kim": "sahip",
+   "durum": "bos",
+   "zaman": 1797048598,
+   "is": ""
+  },
+  {
+   "kim": "mudur",
+   "durum": "rapor",
+   "zaman": 1797048598,
+   "is": ""
+  },
+  {
+   "kim": "sahip",
+   "durum": "calisiyor",
+   "zaman": 1797048610,
+   "is": "Ekiple çalışıyor"
+  },
+  {
+   "kim": "mudur",
+   "durum": "calisiyor",
+   "zaman": 1797048610,
+   "is": "İşleri dağıtıyor"
+  },
+  {
+   "kim": "sahip",
+   "durum": "calisiyor",
+   "zaman": 1797048639,
+   "is": "Ekiple çalışıyor"
+  },
+  {
+   "kim": "mudur",
+   "durum": "calisiyor",
+   "zaman": 1797048639,
+   "is": "İşleri dağıtıyor"
+  },
+  {
+   "kim": "hafiza-sorumlusu",
+   "durum": "bos",
+   "zaman": 1797048736,
+   "is": ""
   }
  ]
 }

@@ -1,0 +1,247 @@
+{
+ "guncelleme": 1797048511,
+ "personel": {
+  "sahip": {
+   "unvan": "Ajans Sahibi",
+   "isim": "Ezgi",
+   "departman": "patron",
+   "durum": "calisiyor",
+   "is": "Ekiple çalışıyor",
+   "zaman": 1797048511
+  },
+  "mudur": {
+   "unvan": "Ajans Müdürü",
+   "isim": "Claude",
+   "departman": "yonetim",
+   "durum": "calisiyor",
+   "is": "İşleri dağıtıyor",
+   "zaman": 1797048511
+  },
+  "musteri-temsilcisi": {
+   "unvan": "Müşteri Temsilcisi",
+   "isim": "Hazar",
+   "departman": "musteri",
+   "durum": "bos",
+   "is": "",
+   "zaman": 0
+  },
+  "arastirmaci": {
+   "unvan": "Araştırmacı",
+   "isim": "Atalay",
+   "departman": "strateji",
+   "durum": "bos",
+   "is": "",
+   "zaman": 0
+  },
+  "kitle-stratejisti": {
+   "unvan": "Kitle Stratejisti",
+   "isim": "Sevim",
+   "departman": "strateji",
+   "durum": "bos",
+   "is": "",
+   "zaman": 0
+  },
+  "butce-planlayici": {
+   "unvan": "Bütçe Planlayıcı",
+   "isim": "Reyhan",
+   "departman": "strateji",
+   "durum": "bos",
+   "is": "",
+   "zaman": 0
+  },
+  "kreatif-yonetmen": {
+   "unvan": "Kreatif Yönetmen",
+   "isim": "Göktunç",
+   "departman": "kreatif",
+   "durum": "bos",
+   "is": "",
+   "zaman": 0
+  },
+  "grafik-tasarimci": {
+   "unvan": "Grafik Tasarımcı",
+   "isim": "Umut",
+   "departman": "kreatif",
+   "durum": "rapor",
+   "is": "",
+   "zaman": 1797047582
+  },
+  "metin-yazari": {
+   "unvan": "Metin Yazarı",
+   "isim": "Ebru",
+   "departman": "icerik",
+   "durum": "bos",
+   "is": "",
+   "zaman": 0
+  },
+  "gorsel-arsiv-sorumlusu": {
+   "unvan": "Görsel Arşiv Sorumlusu",
+   "isim": "Çağla",
+   "departman": "kreatif",
+   "durum": "bos",
+   "is": "",
+   "zaman": 0
+  },
+  "medya-planlayici": {
+   "unvan": "Medya Planlayıcı",
+   "isim": "Aleyna",
+   "departman": "reklam",
+   "durum": "bos",
+   "is": "",
+   "zaman": 0
+  },
+  "kampanya-uygulayici": {
+   "unvan": "Kampanya Uygulayıcı",
+   "isim": "Barış",
+   "departman": "reklam",
+   "durum": "bos",
+   "is": "",
+   "zaman": 0
+  },
+  "analist": {
+   "unvan": "Analist",
+   "isim": "Mert",
+   "departman": "reklam",
+   "durum": "bos",
+   "is": "",
+   "zaman": 1797046554
+  },
+  "denetmen": {
+   "unvan": "Denetmen",
+   "isim": "İbrahim",
+   "departman": "kalite",
+   "durum": "rapor",
+   "is": "",
+   "zaman": 1797047567
+  },
+  "kurulum-uzmani": {
+   "unvan": "Teknik Kurulum Uzmanı",
+   "isim": "Merve",
+   "departman": "teknik",
+   "durum": "bos",
+   "is": "",
+   "zaman": 0
+  },
+  "hafiza-sorumlusu": {
+   "unvan": "Hafıza Sorumlusu",
+   "isim": "Volkan",
+   "departman": "teknik",
+   "durum": "bos",
+   "is": "",
+   "zaman": 0
+  },
+  "beceri-kurucu": {
+   "unvan": "Beceri Sorumlusu",
+   "isim": "Sinem",
+   "departman": "teknik",
+   "durum": "bos",
+   "is": "",
+   "zaman": 0
+  },
+  "sosyal-medya-uzmani": {
+   "unvan": "Sosyal Medya Uzmanı",
+   "isim": "Ferhunde",
+   "departman": "icerik",
+   "durum": "bos",
+   "is": "",
+   "zaman": 0
+  },
+  "seo-uzmani": {
+   "unvan": "SEO Uzmanı",
+   "isim": "Tahsin",
+   "departman": "icerik",
+   "durum": "bos",
+   "is": "",
+   "zaman": 0
+  },
+  "blog-uzmani": {
+   "unvan": "Blog Uzmanı",
+   "isim": "Necla",
+   "departman": "icerik",
+   "durum": "bos",
+   "is": "",
+   "zaman": 0
+  },
+  "google-ads-uzmani": {
+   "unvan": "Google Ads Uzmanı",
+   "isim": "Oğuz",
+   "departman": "reklam",
+   "durum": "bos",
+   "is": "",
+   "zaman": 0
+  }
+ },
+ "olaylar": [
+  {
+   "kim": "sahip",
+   "durum": "bos",
+   "zaman": 1797048233,
+   "is": ""
+  },
+  {
+   "kim": "mudur",
+   "durum": "rapor",
+   "zaman": 1797048233,
+   "is": ""
+  },
+  {
+   "kim": "sahip",
+   "durum": "calisiyor",
+   "zaman": 1797048380,
+   "is": "Ekiple çalışıyor"
+  },
+  {
+   "kim": "mudur",
+   "durum": "calisiyor",
+   "zaman": 1797048380,
+   "is": "İşleri dağıtıyor"
+  },
+  {
+   "kim": "sahip",
+   "durum": "bos",
+   "zaman": 1797048442,
+   "is": ""
+  },
+  {
+   "kim": "mudur",
+   "durum": "rapor",
+   "zaman": 1797048442,
+   "is": ""
+  },
+  {
+   "kim": "sahip",
+   "durum": "calisiyor",
+   "zaman": 1797048478,
+   "is": "Ekiple çalışıyor"
+  },
+  {
+   "kim": "mudur",
+   "durum": "calisiyor",
+   "zaman": 1797048478,
+   "is": "İşleri dağıtıyor"
+  },
+  {
+   "kim": "sahip",
+   "durum": "bos",
+   "zaman": 1797048500,
+   "is": ""
+  },
+  {
+   "kim": "mudur",
+   "durum": "rapor",
+   "zaman": 1797048500,
+   "is": ""
+  },
+  {
+   "kim": "sahip",
+   "durum": "calisiyor",
+   "zaman": 1797048511,
+   "is": "Ekiple çalışıyor"
+  },
+  {
+   "kim": "mudur",
+   "durum": "calisiyor",
+   "zaman": 1797048511,
+   "is": "İşleri dağıtıyor"
+  }
+ ]
+}

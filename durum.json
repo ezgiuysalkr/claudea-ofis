@@ -1,5 +1,5 @@
 {
- "guncelleme": 1797048736,
+ "guncelleme": 1797558578,
  "personel": {
   "sahip": {
    "unvan": "Ajans Sahibi",
@@ -7,7 +7,7 @@
    "departman": "patron",
    "durum": "calisiyor",
    "is": "Ekiple çalışıyor",
-   "zaman": 1797048639
+   "zaman": 1797558578
   },
   "mudur": {
    "unvan": "Ajans Müdürü",
@@ -15,7 +15,7 @@
    "departman": "yonetim",
    "durum": "calisiyor",
    "is": "İşleri dağıtıyor",
-   "zaman": 1797048639
+   "zaman": 1797558578
   },
   "musteri-temsilcisi": {
    "unvan": "Müşteri Temsilcisi",
@@ -61,9 +61,9 @@
    "unvan": "Grafik Tasarımcı",
    "isim": "Umut",
    "departman": "kreatif",
-   "durum": "rapor",
+   "durum": "bos",
    "is": "",
-   "zaman": 1797047582
+   "zaman": 0
   },
   "metin-yazari": {
    "unvan": "Metin Yazarı",
@@ -103,15 +103,15 @@
    "departman": "reklam",
    "durum": "bos",
    "is": "",
-   "zaman": 1797046554
+   "zaman": 0
   },
   "denetmen": {
    "unvan": "Denetmen",
    "isim": "İbrahim",
    "departman": "kalite",
-   "durum": "rapor",
+   "durum": "bos",
    "is": "",
-   "zaman": 1797047567
+   "zaman": 0
   },
   "kurulum-uzmani": {
    "unvan": "Teknik Kurulum Uzmanı",
@@ -127,7 +127,7 @@
    "departman": "teknik",
    "durum": "bos",
    "is": "",
-   "zaman": 1797048736
+   "zaman": 0
   },
   "beceri-kurucu": {
    "unvan": "Beceri Sorumlusu",
@@ -168,80 +168,96 @@
    "durum": "bos",
    "is": "",
    "zaman": 0
+  },
+  "3d-uzmani": {
+   "unvan": "3D Görselleştirme Uzmanı",
+   "isim": "Deniz",
+   "departman": "kreatif",
+   "durum": "bos",
+   "is": "",
+   "zaman": 0
+  },
+  "video-kurgucu": {
+   "unvan": "Video Kurgucu",
+   "isim": "Kerem",
+   "departman": "kreatif",
+   "durum": "bos",
+   "is": "",
+   "zaman": 0
   }
  },
  "olaylar": [
   {
-   "kim": "mudur",
-   "durum": "calisiyor",
-   "zaman": 1797048511,
-   "is": "İşleri dağıtıyor"
-  },
-  {
    "kim": "sahip",
    "durum": "bos",
-   "zaman": 1797048536,
+   "zaman": 1797558358,
    "is": ""
   },
   {
    "kim": "mudur",
    "durum": "rapor",
-   "zaman": 1797048536,
+   "zaman": 1797558358,
    "is": ""
   },
   {
    "kim": "sahip",
    "durum": "calisiyor",
-   "zaman": 1797048551,
+   "zaman": 1797558396,
    "is": "Ekiple çalışıyor"
   },
   {
    "kim": "mudur",
    "durum": "calisiyor",
-   "zaman": 1797048551,
+   "zaman": 1797558396,
    "is": "İşleri dağıtıyor"
   },
   {
    "kim": "sahip",
    "durum": "bos",
-   "zaman": 1797048598,
+   "zaman": 1797558410,
    "is": ""
   },
   {
    "kim": "mudur",
    "durum": "rapor",
-   "zaman": 1797048598,
+   "zaman": 1797558410,
    "is": ""
   },
   {
    "kim": "sahip",
    "durum": "calisiyor",
-   "zaman": 1797048610,
+   "zaman": 1797558434,
    "is": "Ekiple çalışıyor"
   },
   {
    "kim": "mudur",
    "durum": "calisiyor",
-   "zaman": 1797048610,
+   "zaman": 1797558434,
    "is": "İşleri dağıtıyor"
   },
   {
    "kim": "sahip",
-   "durum": "calisiyor",
-   "zaman": 1797048639,
-   "is": "Ekiple çalışıyor"
-  },
-  {
-   "kim": "mudur",
-   "durum": "calisiyor",
-   "zaman": 1797048639,
-   "is": "İşleri dağıtıyor"
-  },
-  {
-   "kim": "hafiza-sorumlusu",
    "durum": "bos",
-   "zaman": 1797048736,
+   "zaman": 1797558444,
    "is": ""
+  },
+  {
+   "kim": "mudur",
+   "durum": "rapor",
+   "zaman": 1797558444,
+   "is": ""
+  },
+  {
+   "kim": "sahip",
+   "durum": "calisiyor",
+   "zaman": 1797558578,
+   "is": "Ekiple çalışıyor"
+  },
+  {
+   "kim": "mudur",
+   "durum": "calisiyor",
+   "zaman": 1797558578,
+   "is": "İşleri dağıtıyor"
   }
  ]
 }

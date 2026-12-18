@@ -32,6 +32,7 @@
   code { display:block; white-space:pre-wrap; background:#110f0d; border:1px solid var(--line); border-radius:8px; padding:8px; margin-top:6px; font:12px/1.4 Consolas, monospace; color:#f1dcc0; }
   #akis div { font-size:12px; color:var(--muted); padding:3px 0; border-bottom:1px dashed #3a332c; }
   #akis b { color:var(--text); }
+  
   /* 3D etiketler */
   .etiket { pointer-events:auto; cursor:pointer; background:rgba(22,18,15,.82); color:#fff; border:1px solid rgba(255,220,170,.35); border-radius:9px; padding:2px 8px 3px; text-align:center; line-height:1.15; white-space:nowrap; user-select:none; transform:translateY(-4px); }
   .etiket b { display:block; font-size:12px; }
@@ -69,6 +70,7 @@
 <main>
   <div id="sahne"><div id="yukleniyor">3D ofis yükleniyor… (ilk açılışta internetten Three.js indirilir)</div></div>
   <aside>
+    
     <div id="detay"></div>
     <h2>Son hareketler</h2>
     <div id="akis"><div>Henüz hareket yok.</div></div>
@@ -111,6 +113,8 @@ const ODA = {
   "seo-uzmani":            {r:[1140,357,1430,440],k:[1115,398]},
   "blog-uzmani":           {r:[1140,442,1460,520],k:[1115,480]},
   "sahip":                 {r:[895,535,1095,800], k:[875,697]},
+  "3d-uzmani":             {r:[1290,40,1400,112], k:[1345,200]},
+  "video-kurgucu":         {r:[1290,114,1400,190],k:[1345,200]},
 };
 const ALAN = {
   toplanti: [1020,40,1280,190], depo:[1290,40,1400,190], mutfak:[830,225,990,330], kopek:[50,690,440,805], salon2:[450,690,880,805],
@@ -149,13 +153,15 @@ const LOOK = {
   "metin-yazari":          {k:1, sac:"#4a2c1a", stil:"uzun-dalga", ten:0, ust:"#d98f6a", alt:"#2b2b33", aks:""},
   "sosyal-medya-uzmani":   {k:1, sac:"#8a3b1f", stil:"kivircik-uzun", ten:1, ust:"#e04f8a", alt:"#30303a", aks:"kulaklik"},
   "seo-uzmani": {k:0, sac:"#6f6055", stil:"kisa-yana", ten:1, ust:"#2d5fa0", alt:"#262a33", aks:"gozluk biyik"},
+  "3d-uzmani":             {k:1, sac:"#2a1a14", stil:"topuz", ten:2, ust:"#2f8f9a", alt:"#2b2b33", aks:"gozluk"},
+  "video-kurgucu":         {k:0, sac:"#1c1612", stil:"kisa-dalga", ten:1, ust:"#c2452f", alt:"#2a2f3a", aks:"kulaklik"},
   "blog-uzmani":           {k:1, sac:"#3a2214", stil:"atkuyrugu", ten:0, ust:"#7a9a5a", alt:"#2e2e36", aks:"gozluk"},
 };
 const ORNEK = {};
 const GRUPLAR = [
   ["Yönetim", ["sahip","mudur"]],
   ["Yönetim ve Müşteri", ["musteri-temsilcisi","hafiza-sorumlusu","beceri-kurucu","arastirmaci","kurulum-uzmani","denetmen"]],
-  ["Kreatif", ["kreatif-yonetmen","grafik-tasarimci","gorsel-arsiv-sorumlusu"]],
+  ["Kreatif", ["kreatif-yonetmen","grafik-tasarimci","gorsel-arsiv-sorumlusu","3d-uzmani","video-kurgucu"]],
   ["İçerik, Sosyal Medya ve SEO", ["metin-yazari","sosyal-medya-uzmani","seo-uzmani","blog-uzmani"]],
   ["Reklam ve Planlama", ["butce-planlayici","kitle-stratejisti","medya-planlayici","kampanya-uygulayici","google-ads-uzmani","analist"]],
 ];
@@ -326,8 +332,7 @@ masa(KOLTUK.mudur.x, KOLTUK.mudur.z + 0.55, "mudur", 1.3); sandalye(KOLTUK.mudur
   for (let i = 0; i < 4; i++) { sandalye(R.cx - 1.35 + i*0.9, R.cz - 0.85, 0); sandalye(R.cx - 1.35 + i*0.9, R.cz + 0.85, Math.PI); }
   kutu(1.8, 0.9, 0.05, "#111", R.cx, 1.35, R.z1 + 0.06); kutu(1.7, 0.8, 0.01, "#2a4a7a", R.cx, 1.35, R.z1 + 0.09, scene, {emissive:"#2a4a7a", emissiveIntensity:.6});
   bitki(R.x2 - 0.4, R.z1 + 0.4);
-  const D = dikdortgen(ALAN.depo); kutu(D.w-0.06, 0.02, D.d-0.06, "#9a948c", D.cx, 0.02, D.cz).castShadow = false; oda(D, W(1340, 200));
-  for (let i = 0; i < 3; i++) kutu(0.6, 0.5, 0.5, "#b08a5a", D.cx - 0.6 + i*0.6, 0.25, D.cz - 0.6);
+  // Depo odası artık Deniz ve Kerem için stüdyo (ODA)
 }
 // Mutfak
 {
@@ -742,6 +747,7 @@ function panelCiz() {
   detayCiz();
 }
 function sec(id) {
+  dispatchEvent(new CustomEvent("ofis-sec", { detail:id }));
   secili = id; etiketGuncelle(); panelCiz();
   const h = KISI[id]; if (h) { const hedef = new THREE.Vector3(h.x, 0.8, h.z); odakla = { hedef, bit: performance.now() + 900 }; }
 }
@@ -758,7 +764,7 @@ function detayCiz() {
 }
 
 // ---------- durum.js okuma ----------
-const CANLI = "https://raw.githubusercontent.com/ezgiuysalkr/claudea-ofis/durum/durum.json";
+const CANLI = "";
 async function yukle() {
   let yeni = null;
   for (const u of [CANLI, "durum.json"]) { if (!u) continue; try { const c = await fetch(u + "?t=" + Math.floor(Date.now()/60000)); if (c.ok) { yeni = await c.json(); break; } } catch (e) {} }
@@ -817,5 +823,6 @@ window.__ofis = { renderer, camera, controls, KISI, KOPEK };
 window.gorunumSifirla = () => { const k = Math.max(0.8, Math.min(1.9, 1.5 / camera.aspect)); camera.position.set(0.2, 37*k, 25*k); controls.target.set(0.2, 0, 0); };
 gorunumSifirla();
 </script>
+
 </body>
 </html>

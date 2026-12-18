@@ -764,7 +764,7 @@ function detayCiz() {
 }
 
 // ---------- durum.js okuma ----------
-const CANLI = "";
+const CANLI = "https://raw.githubusercontent.com/ezgiuysalkr/claudea-ofis/durum/durum.json";
 async function yukle() {
   let yeni = null;
   for (const u of [CANLI, "durum.json"]) { if (!u) continue; try { const c = await fetch(u + "?t=" + Math.floor(Date.now()/60000)); if (c.ok) { yeni = await c.json(); break; } } catch (e) {} }

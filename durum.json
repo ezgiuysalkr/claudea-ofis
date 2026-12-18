@@ -1,5 +1,5 @@
 {
- "guncelleme": 1797558578,
+ "guncelleme": 1797590018,
  "personel": {
   "sahip": {
    "unvan": "Ajans Sahibi",
@@ -7,7 +7,7 @@
    "departman": "patron",
    "durum": "calisiyor",
    "is": "Ekiple çalışıyor",
-   "zaman": 1797558578
+   "zaman": 1797590018
   },
   "mudur": {
    "unvan": "Ajans Müdürü",
@@ -15,7 +15,7 @@
    "departman": "yonetim",
    "durum": "calisiyor",
    "is": "İşleri dağıtıyor",
-   "zaman": 1797558578
+   "zaman": 1797590018
   },
   "musteri-temsilcisi": {
    "unvan": "Müşteri Temsilcisi",
@@ -125,9 +125,9 @@
    "unvan": "Hafıza Sorumlusu",
    "isim": "Volkan",
    "departman": "teknik",
-   "durum": "bos",
+   "durum": "rapor",
    "is": "",
-   "zaman": 0
+   "zaman": 1797577122
   },
   "beceri-kurucu": {
    "unvan": "Beceri Sorumlusu",
@@ -141,9 +141,9 @@
    "unvan": "Sosyal Medya Uzmanı",
    "isim": "Ferhunde",
    "departman": "icerik",
-   "durum": "bos",
+   "durum": "rapor",
    "is": "",
-   "zaman": 0
+   "zaman": 1797576950
   },
   "seo-uzmani": {
    "unvan": "SEO Uzmanı",
@@ -189,74 +189,74 @@
  "olaylar": [
   {
    "kim": "sahip",
-   "durum": "bos",
-   "zaman": 1797558358,
-   "is": ""
-  },
-  {
-   "kim": "mudur",
-   "durum": "rapor",
-   "zaman": 1797558358,
-   "is": ""
-  },
-  {
-   "kim": "sahip",
    "durum": "calisiyor",
-   "zaman": 1797558396,
+   "zaman": 1797577136,
    "is": "Ekiple çalışıyor"
   },
   {
    "kim": "mudur",
    "durum": "calisiyor",
-   "zaman": 1797558396,
+   "zaman": 1797577136,
    "is": "İşleri dağıtıyor"
   },
   {
    "kim": "sahip",
    "durum": "bos",
-   "zaman": 1797558410,
+   "zaman": 1797577171,
    "is": ""
   },
   {
    "kim": "mudur",
    "durum": "rapor",
-   "zaman": 1797558410,
+   "zaman": 1797577171,
    "is": ""
   },
   {
    "kim": "sahip",
    "durum": "calisiyor",
-   "zaman": 1797558434,
+   "zaman": 1797577267,
    "is": "Ekiple çalışıyor"
   },
   {
    "kim": "mudur",
    "durum": "calisiyor",
-   "zaman": 1797558434,
+   "zaman": 1797577267,
+   "is": "İşleri dağıtıyor"
+  },
+  {
+   "kim": "sahip",
+   "durum": "calisiyor",
+   "zaman": 1797586919,
+   "is": "Ekiple çalışıyor"
+  },
+  {
+   "kim": "mudur",
+   "durum": "calisiyor",
+   "zaman": 1797586919,
    "is": "İşleri dağıtıyor"
   },
   {
    "kim": "sahip",
    "durum": "bos",
-   "zaman": 1797558444,
+   "zaman": 1797586942,
    "is": ""
   },
   {
    "kim": "mudur",
    "durum": "rapor",
-   "zaman": 1797558444,
+   "zaman": 1797586942,
    "is": ""
   },
   {
    "kim": "sahip",
    "durum": "calisiyor",
-   "zaman": 1797558578,
+   "zaman": 1797590018,
    "is": "Ekiple çalışıyor"
   },
   {
    "kim": "mudur",
    "durum": "calisiyor",
-   "zaman": 1797558578,
+   "zaman": 1797590018,
    "is": "İşleri dağıtıyor"
   }
  ]
